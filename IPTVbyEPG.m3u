@@ -1,0 +1,893 @@
+#EXTM3U url-tvg="https://cdn.epg.one/epg2.xml"
+
+#EXTINF:-1 tvg-chno="1" tvg-id="726" tvg-logo="https://cdn.epg.one/img2/726.png" group-title="Общественные",Мир HD
+http://hls-mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-chno="2" tvg-id="162" tvg-logo="https://cdn.epg.one/img2/162.png" group-title="Общественные",НТВ HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_NTV/variant.m3u8
+#EXTINF:-1 tvg-chno="3" tvg-id="1000" tvg-logo="https://cdn.epg.one/img2/1000.png" group-title="Общественные",ОТР HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_OTR/variant.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="146" tvg-logo="https://cdn.epg.one/img2/146.png" group-title="Общественные",Первый канал HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_1TVHD/variant.m3u8
+#EXTINF:-1 tvg-chno="5" tvg-id="18" tvg-logo="https://cdn.epg.one/img2/18.png" group-title="Общественные",РЕН ТВ HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV/variant.m3u8
+#EXTINF:-1 tvg-chno="6" tvg-id="711" tvg-logo="https://cdn.epg.one/img2/711.png" group-title="Общественные",Россия 1 HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1/variant.m3u8
+#EXTINF:-1 tvg-chno="7" tvg-id="405" tvg-logo="https://cdn.epg.one/img2/405.png" group-title="Общественные",Звезда
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA/variant.m3u8
+#EXTINF:-1 tvg-chno="8" tvg-id="7258" tvg-logo="https://cdn.epg.one/img2/7258.png" group-title="Общественные",НТВ Мир
+https://streaming.thestream.cyou/live/213.m3u8
+#EXTINF:-1 tvg-chno="9" tvg-id="4830" tvg-logo="https://cdn.epg.one/img2/4830.png" group-title="Общественные",Первый Канал Европа
+https://streaming.thestream.cyou/live/210.m3u8
+#EXTINF:-1 tvg-chno="10" tvg-id="427" tvg-logo="https://cdn.epg.one/img2/427.png" group-title="Общественные",Пятый канал
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV/variant.m3u8
+#EXTINF:-1 tvg-chno="11" tvg-id="649" tvg-logo="https://cdn.epg.one/img2/649.png" group-title="Общественные",ТВ Центр
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC/variant.m3u8
+#EXTINF:-1 tvg-chno="12" tvg-id="649" tvg-logo="https://cdn.epg.one/img2/649.png" group-title="Общественные",ТВ Центр + (Элиста)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R04_TVC/variant.m3u8
+#EXTINF:-1 tvg-chno="13" tvg-id="405" tvg-logo="https://cdn.epg.one/img2/405.png" group-title="Общественные",Звезда +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_2/variant.m3u8
+#EXTINF:-1 tvg-chno="14" tvg-id="3036" tvg-logo="https://cdn.epg.one/img2/3036.png" group-title="Общественные",Звезда +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_ZVEZDA_7/variant.m3u8
+#EXTINF:-1 tvg-chno="15" tvg-id="3019" tvg-logo="https://cdn.epg.one/img2/3019.png" group-title="Общественные",Мир +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_2/variant.m3u8
+#EXTINF:-1 tvg-chno="16" tvg-id="3020" tvg-logo="https://cdn.epg.one/img2/3020.png" group-title="Общественные",Мир +4
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv3_2500/playlist.m3u8
+#EXTINF:-1 tvg-chno="17" tvg-id="3021" tvg-logo="https://cdn.epg.one/img2/3021.png" group-title="Общественные",Мир +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MIR_7/variant.m3u8
+#EXTINF:-1 tvg-chno="18" tvg-id="162" tvg-logo="https://cdn.epg.one/img2/162.png" group-title="Общественные",НТВ +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R03_OTT_NTV_URAL_EKT/variant.m3u8
+#EXTINF:-1 tvg-chno="19" tvg-id="2034" tvg-logo="https://cdn.epg.one/img2/2034.png" group-title="Общественные",Первый канал +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R03_OTT_1TV_EKT/variant.m3u8?version=2
+#EXTINF:-1 tvg-chno="20" tvg-id="20" tvg-logo="https://cdn.epg.one/img2/20.png" group-title="Общественные",Первый канал +6
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_6/variant.m3u8
+#EXTINF:-1 tvg-chno="21" tvg-id="3027" tvg-logo="https://cdn.epg.one/img2/3027.png" group-title="Общественные",Первый канал +8
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_1TVSD_8/variant.m3u8
+#EXTINF:-1 tvg-chno="22" tvg-id="427" tvg-logo="https://cdn.epg.one/img2/427.png" group-title="Общественные",Пятый канал +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_2/variant.m3u8
+#EXTINF:-1 tvg-chno="23" tvg-id="427" tvg-logo="https://cdn.epg.one/img2/427.png" group-title="Общественные",Пятый канал +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_4/variant.m3u8
+#EXTINF:-1 tvg-chno="24" tvg-id="427" tvg-logo="https://cdn.epg.one/img2/427.png" group-title="Общественные",Пятый канал +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_5TV_7/variant.m3u8
+#EXTINF:-1 tvg-chno="25" tvg-id="18" tvg-logo="https://cdn.epg.one/img2/18.png" group-title="Общественные",РЕН ТВ +2
+http://178.134.1.158:8081/RENTV/index.m3u8?token=tva.in.ua
+#EXTINF:-1 tvg-chno="26" tvg-id="18" tvg-logo="https://cdn.epg.one/img2/18.png" group-title="Общественные",РЕН ТВ +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_4/variant.m3u8
+#EXTINF:-1 tvg-chno="27" tvg-id="18" tvg-logo="https://cdn.epg.one/img2/18.png" group-title="Общественные",РЕН ТВ +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_RENTV_7/variant.m3u8
+#EXTINF:-1 tvg-chno="28" tvg-id="3000" tvg-logo="https://cdn.epg.one/img2/3000.png" group-title="Общественные",Россия 1 +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_2/variant.m3u8
+#EXTINF:-1 tvg-chno="29" tvg-id="3001" tvg-logo="https://cdn.epg.one/img2/3001.png" group-title="Общественные",Россия 1 +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIA1_4/variant.m3u8
+#EXTINF:-1 tvg-chno="30" tvg-id="2038" tvg-logo="https://cdn.epg.one/img2/2038.png" group-title="Общественные",ТВ Центр +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_2/variant.m3u8
+#EXTINF:-1 tvg-chno="31" tvg-id="3037" tvg-logo="https://cdn.epg.one/img2/3037.png" group-title="Общественные",ТВ Центр +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_4/variant.m3u8
+#EXTINF:-1 tvg-chno="32" tvg-id="3038" tvg-logo="https://cdn.epg.one/img2/3038.png" group-title="Общественные",ТВ Центр +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TVC_7/variant.m3u8
+#EXTINF:-1 tvg-chno="33" tvg-id="2538" tvg-logo="https://cdn.epg.one/img2/2538.png" group-title="Беларуские",Беларусь 1 HD
+https://edge55.dc.beltelecom.by/ngtrk/_definst_/smil:belarus1.smil/chunklist_w_b1460000_sleng.m3u8
+#EXTINF:-1 tvg-chno="34" tvg-id="2540" tvg-logo="https://cdn.epg.one/img2/2540.png" group-title="Беларуские",Беларусь 3 HD
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus3.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:-1 tvg-chno="35" tvg-id="2539" tvg-logo="https://cdn.epg.one/img2/2539.png" group-title="Беларуские",Беларусь 2
+http://194.158.222.36:6111
+#EXTINF:-1 tvg-chno="36" tvg-id="2170" tvg-logo="https://cdn.epg.one/img2/2170.png" group-title="Беларуские",Беларусь 24
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:belarus24.smil/chunklist_b5160000_sleng.m3u8
+#EXTINF:-1 tvg-chno="37" tvg-id="2545" tvg-logo="https://cdn.epg.one/img2/2545.png" group-title="Беларуские",ОНТ
+http://194.158.222.36:6102
+#EXTINF:-1 tvg-chno="38" tvg-id="4458" tvg-logo="https://cdn.epg.one/img2/4458.png" group-title="Новости",360 Новости HD
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="39" tvg-id="2398" tvg-logo="https://cdn.epg.one/img2/2398.png" group-title="Новости",ВМЕСТЕ:РФ HD
+https://qcpdqumitwf.a.trbcdn.net/livemastersrt/pr4mw_lvie-vmesterf-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="40" tvg-id="9078" tvg-logo="https://cdn.epg.one/img2/9078.png" group-title="Новости",Конгресс ТВ HD
+https://live-4.otcnet.ru/504/135/1080p/index.m3u8
+#EXTINF:-1 tvg-chno="41" tvg-id="2078" tvg-logo="https://cdn.epg.one/img2/2078.png" group-title="Новости",Мир 24 HD
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mir24_2500/playlist.m3u8
+#EXTINF:-1 tvg-chno="42" tvg-id="11320" tvg-logo="https://cdn.epg.one/img2/11320.png" group-title="Новости",Первый информационный HD
+https://edge50.dc.beltelecom.by/ngtrk/_definst_/smil:informacionnyy.smil/chunklist_w868240704_b5160000_sleng.m3u8
+#EXTINF:-1 tvg-chno="43" tvg-id="743" tvg-logo="https://cdn.epg.one/img2/743.png" group-title="Новости",РБК HD
+http://online.video.rbc.ru/online/rbctvhd_1080p/index.m3u8
+#EXTINF:-1 tvg-chno="44" tvg-id="2271" tvg-logo="https://cdn.epg.one/img2/2271.png" group-title="Новости",Известия
+http://igi-hls.cdnvideo.ru/igi/igi_tcode/playlist.m3u8
+#EXTINF:-1 tvg-chno="45" tvg-id="2264" tvg-logo="https://cdn.epg.one/img2/2264.png" group-title="Новости",Инфоканал
+https://github.com/CrocoUser/files/raw/refs/heads/main/infokanal.m3u8
+#EXTINF:-1 tvg-chno="46" tvg-id="2476" tvg-logo="https://cdn.epg.one/img2/2476.png" group-title="Новости",Красная линия
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
+#EXTINF:-1 tvg-chno="47" tvg-id="2465" tvg-logo="https://cdn.epg.one/img2/2465.png" group-title="Новости",ЛДПР ТВ
+http://46.46.143.222:1935/live/mp4:ldpr.stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="48" tvg-id="334" tvg-logo="https://cdn.epg.one/img2/334.png" group-title="Новости",Москва 24
+https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
+#EXTINF:-1 tvg-chno="49" tvg-id="2753" tvg-logo="https://cdn.epg.one/img2/2753.png" group-title="Новости",Про бизнес
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
+#EXTINF:-1 tvg-chno="50" tvg-id="1683" tvg-logo="https://cdn.epg.one/img2/1683.png" group-title="Новости",Россия 24
+http://91.210.192.13:1000/russia-24
+#EXTINF:-1 tvg-chno="51" tvg-id="2975" tvg-logo="https://cdn.epg.one/img2/2975.png" group-title="Новости",Россия 24 +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_ROSSIA24_EKT/variant.m3u8?version=2
+#EXTINF:-1 tvg-chno="52" tvg-id="2051" tvg-logo="https://cdn.epg.one/img2/2051.png" group-title="Спортивные",Матч ТВ
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MATCHTV/variant.m3u8
+#EXTINF:-1 tvg-chno="53" tvg-id="7889" tvg-logo="https://cdn.epg.one/img2/7889.png" group-title="Спортивные",Окко Спорт
+http://185.221.213.254:8080/Okko/index.m3u8
+#EXTINF:-1 tvg-chno="54" tvg-id="4678" tvg-logo="https://cdn.epg.one/img2/4678.png" group-title="Спортивные",ТВ Спорт
+http://live-3.otcnet.ru/sportivny/index.m3u8
+#EXTINF:-1 tvg-chno="55" tvg-id="2782" tvg-logo="https://cdn.epg.one/img2/2782.png" group-title="Спортивные",Футбол
+http://178.124.179.122:8088/Setanta1/index.m3u8
+#EXTINF:-1 tvg-chno="56" tvg-id="2052" tvg-logo="https://cdn.epg.one/img2/2052.png" group-title="Спортивные",Eurosport 1
+http://178.134.1.158:8081/eurosport/index.m3u8
+#EXTINF:-1 tvg-chno="57" tvg-id="2053" tvg-logo="https://cdn.epg.one/img2/2053.png" group-title="Спортивные",Extreme Sports
+http://flussonic.mkpnet.ru/tv-1a9441fd32d63873/video.m3u8
+#EXTINF:-1 tvg-chno="58" tvg-id="7517" tvg-logo="https://cdn.epg.one/img2/7517.png" group-title="Спортивные",Setanta Sports 1
+http://stream.mcquack.net/234/index.m3u8
+#EXTINF:-1 tvg-chno="59" tvg-id="2363" tvg-logo="https://cdn.epg.one/img2/2363.png" group-title="Спортивные",Setanta Sports 2
+http://stream.mcquack.net/235/index.m3u8
+#EXTINF:-1 tvg-chno="60" tvg-id="7507" tvg-logo="https://cdn.epg.one/img2/7507.png" group-title="Спортивные",Trace Sport Stars
+https://stream8.cinerama.uz/1274/index.m3u8
+#EXTINF:-1 tvg-chno="61" tvg-id="2055" tvg-logo="https://cdn.epg.one/img2/2055.png" group-title="Спортивные",Viju+ Sport
+http://178.134.1.158:8081/viasatsport/index.m3u8
+#EXTINF:-1 tvg-chno="62" tvg-id="2530" tvg-logo="https://cdn.epg.one/img2/2530.png" group-title="Спортивные",СТАРТ
+https://bl.webcaster.pro/media/playlist/api_free_fd14ed34164a52d1090e4cb9db93683f/4_79276517/1080p/d33bbf3e6ac7c41524eae5d1c3d9258d/4873167902.m3u8?live=60&ref=https://tvstart.ru/channels/tv-start/
+#EXTINF:-1 tvg-chno="63" tvg-id="9112" tvg-logo="https://cdn.epg.one/img2/9112.png" group-title="Спортивные",Старт Триумф
+https://bl.webcaster.pro/media/playlist/free_fe8dc1b768a84b8b0333db826471f17e_hd/33_85479982/1080p/8666c3e935faf6ef47ffd601e8e48868/4821408969.m3u8?live=60&ref=https://tvstart.ru/ru/pages/start-triumph/
+#EXTINF:-1 tvg-chno="64" tvg-id="2417" tvg-logo="https://cdn.epg.one/img2/2417.png" group-title="Познавательные",Большая Азия HD
+https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-chno="65" tvg-id="16" tvg-logo="https://cdn.epg.one/img2/16.png" group-title="Познавательные",Доктор HD
+https://s07.watcher.uz/165/video.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjb250cmFjdF9pZCI6MjcwMTc3LCJsb2dpbiI6InR2LTI3MDE3NyIsInRlbXBvcmFyeSI6ZmFsc2UsImlzX29hdXRoIjpmYWxzZSwiY3JlYXRlZF90aW1lIjoxNjUwMjgzMDI3fQ.LadLj4b6plIxTGCWntQQqsQGZ3R9EsvwhaXQd1sur2g%3A15
+#EXTINF:-1 tvg-chno="66" tvg-id="2471" tvg-logo="https://cdn.epg.one/img2/2471.png" group-title="Познавательные",РЖД HD
+http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="67" tvg-id="415" tvg-logo="https://cdn.epg.one/img2/415.png" group-title="Познавательные",Точка.РФ HD
+http://stream.mcquack.net/161/index.m3u8
+#EXTINF:-1 tvg-chno="68" tvg-id="2356" tvg-logo="https://cdn.epg.one/img2/2356.png" group-title="Познавательные",History 2 HD
+http://95.67.12.81:10620
+#EXTINF:-1 tvg-chno="69" tvg-id="5600" tvg-logo="https://cdn.epg.one/img2/5600.png" group-title="Познавательные",Univer TV HD
+http://cdn.universmotri.ru/live/univer.sdp_1080p/playlist.m3u8
+#EXTINF:-1 tvg-chno="70" tvg-id="2008" tvg-logo="https://cdn.epg.one/img2/2008.png" group-title="Познавательные",АВТО 24
+http://flussonic.mkpnet.ru/tv-a5fa84789fc4add5/video.m3u8
+#EXTINF:-1 tvg-chno="71" tvg-id="2498" tvg-logo="https://cdn.epg.one/img2/2498.png" group-title="Познавательные",В мире животных
+http://stream.mcquack.net/241/index.m3u8
+#EXTINF:-1 tvg-chno="72" tvg-id="2451" tvg-logo="https://cdn.epg.one/img2/2451.png" group-title="Познавательные",Вопросы и ответы
+http://stream.mcquack.net/76/index.m3u8
+#EXTINF:-1 tvg-chno="73" tvg-id="2432" tvg-logo="https://cdn.epg.one/img2/2432.png" group-title="Познавательные",Живая Планета
+http://185.46.16.239:8000/Zhivaya_Planeta
+#EXTINF:-1 tvg-chno="74" tvg-id="2449" tvg-logo="https://cdn.epg.one/img2/2449.png" group-title="Познавательные",Здоровое ТВ
+http://flussonic.mkpnet.ru/tv-92fa9d648cab0f3f/video.m3u8
+#EXTINF:-1 tvg-chno="75" tvg-id="367" tvg-logo="https://cdn.epg.one/img2/367.png" group-title="Познавательные",Зоопарк
+http://188.113.190.15/46/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-chno="76" tvg-id="1036" tvg-logo="https://cdn.epg.one/img2/1036.png" group-title="Познавательные",История
+http://185.46.16.239:8000/Istoriya
+#EXTINF:-1 tvg-chno="77" tvg-id="675" tvg-logo="https://cdn.epg.one/img2/675.png" group-title="Познавательные",Моя Планета
+http://flussonic.mkpnet.ru/tv-6febc5aecf84848d/video.m3u8
+#EXTINF:-1 tvg-chno="78" tvg-id="2028" tvg-logo="https://cdn.epg.one/img2/2028.png" group-title="Познавательные",Моя Стихия
+http://stream.mcquack.net/141/index.m3u8
+#EXTINF:-1 tvg-chno="79" tvg-id="723" tvg-logo="https://cdn.epg.one/img2/723.png" group-title="Познавательные",НАУКА
+http://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1 tvg-chno="80" tvg-id="2462" tvg-logo="https://cdn.epg.one/img2/2462.png" group-title="Познавательные",Открытый мир
+http://v4.proofix.ru/0mir/index.m3u8
+#EXTINF:-1 tvg-chno="81" tvg-id="2434" tvg-logo="https://cdn.epg.one/img2/2434.png" group-title="Познавательные",Пёс и Ко
+http://188.113.190.15/55/tracks-v1a1/index.m3u8
+#EXTINF:-1 tvg-chno="82" tvg-id="2471" tvg-logo="https://cdn.epg.one/img2/2471.png" group-title="Познавательные",РЖД ТВ
+http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="83" tvg-id="365" tvg-logo="https://cdn.epg.one/img2/365.png" group-title="Познавательные",Animal Planet
+http://stream.mcquack.net/114/index.m3u8
+#EXTINF:-1 tvg-chno="84" tvg-id="325" tvg-logo="https://cdn.epg.one/img2/325.png" group-title="Познавательные",Discovery Channel
+http://stream.mcquack.net/177/index.m3u8
+#EXTINF:-1 tvg-chno="85" tvg-id="2428" tvg-logo="https://cdn.epg.one/img2/2428.png" group-title="Познавательные",Nano
+http://s1.tv-nano.com/Nano_rec/index.m3u8
+#EXTINF:-1 tvg-chno="86" tvg-id="102" tvg-logo="https://cdn.epg.one/img2/102.png" group-title="Познавательные",National Geographic
+http://stream.mcquack.net/116/index.m3u8
+#EXTINF:-1 tvg-chno="87" tvg-id="9082" tvg-logo="https://cdn.epg.one/img2/9082.png" group-title="Познавательные",The Explorers
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+#EXTINF:-1 tvg-chno="88" tvg-id="521" tvg-logo="https://cdn.epg.one/img2/521.png" group-title="Познавательные",Viju Explore
+http://stream.mcquack.net/239/index.m3u8
+#EXTINF:-1 tvg-chno="89" tvg-id="277" tvg-logo="https://cdn.epg.one/img2/277.png" group-title="Познавательные",Viju History
+http://stream.mcquack.net/101/index.m3u8
+#EXTINF:-1 tvg-chno="90" tvg-id="765" tvg-logo="https://cdn.epg.one/img2/765.png" group-title="Познавательные",viju Nature
+http://46.53.200.153:7777/play/a01k/index.m3u8
+#EXTINF:-1 tvg-chno="91" tvg-id="2732" tvg-logo="https://cdn.epg.one/img2/2732.png" group-title="Кино и сериалы",Премиальное HD
+http://stream.mcquack.net/421/index.m3u8
+#EXTINF:-1 tvg-chno="92" tvg-id="934" tvg-logo="https://cdn.epg.one/img2/934.png" group-title="Кино и сериалы",Hollywood HD
+http://5.188.159.128:8070/HOLLYWOOD_HD/index.m3u8
+#EXTINF:-1 tvg-chno="93" tvg-id="3361" tvg-logo="https://cdn.epg.one/img2/3361.png" group-title="Кино и сериалы",Trash HD
+http://5.188.159.128:8070/Trash_HD/index.m3u8
+#EXTINF:-1 tvg-chno="94" tvg-id="1013" tvg-logo="https://cdn.epg.one/img2/1013.png" group-title="Кино и сериалы",viju+ Premiere HD
+http://stream.mcquack.net/202/index.m3u8
+#EXTINF:-1 tvg-chno="95" tvg-id="834" tvg-logo="https://cdn.epg.one/img2/834.png" group-title="Кино и сериалы",Дом Кино
+https://streaming.televizor-24-tochka.ru/live/44.m3u8
+#EXTINF:-1 tvg-chno="96" tvg-id="352" tvg-logo="https://cdn.epg.one/img2/352.png" group-title="Кино и сериалы",Еврокино
+http://176.118.197.101/Evrokino/index.m3u8
+#EXTINF:-1 tvg-chno="97" tvg-id="1037" tvg-logo="https://cdn.epg.one/img2/1037.png" group-title="Кино и сериалы",Кино ТВ
+http://194.152.35.17/kino-tv/index.m3u8
+#EXTINF:-1 tvg-chno="98" tvg-id="2407" tvg-logo="https://cdn.epg.one/img2/2407.png" group-title="Кино и сериалы",Киноман
+http://flussonic.mkpnet.ru/tv-e055808223a74709/video.m3u8
+#EXTINF:-1 tvg-chno="99" tvg-id="2834" tvg-logo="https://cdn.epg.one/img2/2834.png" group-title="Кино и сериалы",Кинопоказ
+http://176.118.197.101/Kinopokaz/index.m3u8
+#EXTINF:-1 tvg-chno="100" tvg-id="11341" tvg-logo="https://cdn.epg.one/img2/11341.png" group-title="Кино и сериалы",КиноСезон
+http://stitch.teletarget.ru/vintera/movieseason/index.m3u8
+#EXTINF:-1 tvg-chno="101" tvg-id="799" tvg-logo="https://cdn.epg.one/img2/799.png" group-title="Кино и сериалы",Киносерия
+https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-chno="102" tvg-id="477" tvg-logo="https://cdn.epg.one/img2/477.png" group-title="Кино и сериалы",Любимое Кино
+http://176.118.197.101/LubimoeKino/index.m3u8
+#EXTINF:-1 tvg-chno="103" tvg-id="3357" tvg-logo="https://cdn.epg.one/img2/3357.png" group-title="Кино и сериалы",Мосфильм. Золотая коллекция
+http://178.134.1.158:8081/mosfilm/index.m3u8
+#EXTINF:-1 tvg-chno="104" tvg-id="518" tvg-logo="https://cdn.epg.one/img2/518.png" group-title="Кино и сериалы",НСТ
+http://stream.mcquack.net/207/index.m3u8
+#EXTINF:-1 tvg-chno="105" tvg-id="1753" tvg-logo="https://cdn.epg.one/img2/1753.png" group-title="Кино и сериалы",НТВ Право
+http://cdn.ntv.ru/th_pravo/mono.m3u8
+#EXTINF:-1 tvg-chno="106" tvg-id="1754" tvg-logo="https://cdn.epg.one/img2/1754.png" group-title="Кино и сериалы",НТВ Сериал
+http://stream.mcquack.net/301/index.m3u8
+#EXTINF:-1 tvg-chno="107" tvg-id="2041" tvg-logo="https://cdn.epg.one/img2/2041.png" group-title="Кино и сериалы",НТВ Хит
+http://cdn.ntv.ru/th_hit/mono.m3u8
+#EXTINF:-1 tvg-chno="108" tvg-id="2447" tvg-logo="https://cdn.epg.one/img2/2447.png" group-title="Кино и сериалы",Победа
+https://streaming.thestream.cyou/live/43.m3u8
+#EXTINF:-1 tvg-chno="109" tvg-id="2402" tvg-logo="https://cdn.epg.one/img2/2402.png" group-title="Кино и сериалы",Ретро
+http://176.118.197.101/Retro/index.m3u8
+#EXTINF:-1 tvg-chno="110" tvg-id="1570" tvg-logo="https://cdn.epg.one/img2/1570.png" group-title="Кино и сериалы",Русский детектив
+http://flussonic.mkpnet.ru/tv-2997fed720614567/video.m3u8
+#EXTINF:-1 tvg-chno="111" tvg-id="53" tvg-logo="https://cdn.epg.one/img2/53.png" group-title="Кино и сериалы",Русский Иллюзион
+http://185.46.16.239:8000/Russkiy_Illyuzion
+#EXTINF:-1 tvg-chno="112" tvg-id="401" tvg-logo="https://cdn.epg.one/img2/401.png" group-title="Кино и сериалы",Русский роман
+http://flussonic.mkpnet.ru/tv-c90a71c34cc779ac/video.m3u8
+#EXTINF:-1 tvg-chno="113" tvg-id="1322" tvg-logo="https://cdn.epg.one/img2/1322.png" group-title="Кино и сериалы",СТС Love
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STSLOVE/variant.m3u8
+#EXTINF:-1 tvg-chno="114" tvg-id="2007" tvg-logo="https://cdn.epg.one/img2/2007.png" group-title="Кино и сериалы",Amedia Hit
+http://stream.mcquack.net/162/index.m3u8
+#EXTINF:-1 tvg-chno="115" tvg-id="2754" tvg-logo="https://cdn.epg.one/img2/2754.png" group-title="Кино и сериалы",Cinema
+http://194.152.35.17/cinema/index.m3u8
+#EXTINF:-1 tvg-chno="116" tvg-id="6719" tvg-logo="https://cdn.epg.one/img2/6719.png" group-title="Кино и сериалы",Fresh Adventure
+http://stream.mcquack.net/432/index.m3u8
+#EXTINF:-1 tvg-chno="117" tvg-id="6105" tvg-logo="https://cdn.epg.one/img2/6105.png" group-title="Кино и сериалы",Fresh Cinema
+http://stream.mcquack.net/423/index.m3u8
+#EXTINF:-1 tvg-chno="118" tvg-id="6711" tvg-logo="https://cdn.epg.one/img2/6711.png" group-title="Кино и сериалы",Fresh Comedy
+http://stream.mcquack.net/426/index.m3u8
+#EXTINF:-1 tvg-chno="119" tvg-id="6716" tvg-logo="https://cdn.epg.one/img2/6716.png" group-title="Кино и сериалы",Fresh Fantastic
+http://stream.mcquack.net/429/index.m3u8
+#EXTINF:-1 tvg-chno="120" tvg-id="6712" tvg-logo="https://cdn.epg.one/img2/6712.png" group-title="Кино и сериалы",Fresh Premiere
+http://stream.mcquack.net/424/index.m3u8
+#EXTINF:-1 tvg-chno="121" tvg-id="6715" tvg-logo="https://cdn.epg.one/img2/6715.png" group-title="Кино и сериалы",Fresh VHS
+http://stream.mcquack.net/428/index.m3u8
+#EXTINF:-1 tvg-chno="122" tvg-id="1031" tvg-logo="https://cdn.epg.one/img2/1031.png" group-title="Кино и сериалы",FX
+http://stream.mcquack.net/182/index.m3u8
+#EXTINF:-1 tvg-chno="123" tvg-id="127" tvg-logo="https://cdn.epg.one/img2/127.png" group-title="Кино и сериалы",Viju TV1000
+http://stream.mcquack.net/110/index.m3u8
+#EXTINF:-1 tvg-chno="124" tvg-id="267" tvg-logo="https://cdn.epg.one/img2/267.png" group-title="Кино и сериалы",Viju TV1000 русское
+http://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1 tvg-chno="125" tvg-id="125" tvg-logo="https://cdn.epg.one/img2/125.png" group-title="Кино и сериалы",Viju TV1000 Action
+http://217.11.177.56/streams/media/tv1000-action_720x576/index.m3u8
+#EXTINF:-1 tvg-chno="126" tvg-id="994" tvg-logo="https://cdn.epg.one/img2/994.png" group-title="Кино и сериалы (Российские)",Русский бестселлер
+http://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
+#EXTINF:-1 tvg-chno="127" tvg-id="6241" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы (Российские)",Start Air
+http://176.118.197.101/START_AIR/index.m3u8
+#EXTINF:-1 tvg-chno="128" tvg-id="353" tvg-logo="https://cdn.epg.one/img2/353.png" group-title="Развлекательные",ТНТ HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
+#EXTINF:-1 tvg-chno="129" tvg-id="1649" tvg-logo="https://cdn.epg.one/img2/1649.png" group-title="Развлекательные",ТНТ4 HD
+https://bl.rutube.ru/livestream/c801a7087e29a097192d74c270fbc6c1/index.m3u8?s=zhnm9INH7ysOhS2LQStm2A&e=2070623480&scheme=https
+#EXTINF:-1 tvg-chno="130" tvg-id="323" tvg-logo="https://cdn.epg.one/img2/323.png" group-title="Развлекательные",2x2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_2X2/variant.m3u8
+#EXTINF:-1 tvg-chno="131" tvg-id="2265" tvg-logo="https://cdn.epg.one/img2/2265.png" group-title="Развлекательные",360
+https://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-03-srt.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="132" tvg-id="304" tvg-logo="https://cdn.epg.one/img2/304.png" group-title="Развлекательные",Домашний
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
+#EXTINF:-1 tvg-chno="133" tvg-id="2444" tvg-logo="https://cdn.epg.one/img2/2444.png" group-title="Развлекательные",Мужской
+http://flussonic.mkpnet.ru/tv-55c94e838b306657/video.m3u8
+#EXTINF:-1 tvg-chno="134" tvg-id="2297" tvg-logo="https://cdn.epg.one/img2/2297.png" group-title="Развлекательные",Продвижение
+http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
+#EXTINF:-1 tvg-chno="135" tvg-id="1003" tvg-logo="https://cdn.epg.one/img2/1003.png" group-title="Развлекательные",Пятница!
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PYATNIZZA/variant.m3u8
+#EXTINF:-1 tvg-chno="136" tvg-id="79" tvg-logo="https://cdn.epg.one/img2/79.png" group-title="Развлекательные",СТС
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
+#EXTINF:-1 tvg-chno="137" tvg-id="2288" tvg-logo="https://cdn.epg.one/img2/2288.png" group-title="Развлекательные",Суббота!
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
+#EXTINF:-1 tvg-chno="138" tvg-id="2426" tvg-logo="https://cdn.epg.one/img2/2426.png" group-title="Развлекательные",Тайна
+https://bl.rutube.ru/livestream/a11c890a0ec0730ad33bdaaf2d244e1a/index.m3u8?s=hCc3BqSwghCQ0GRhDJ967A&e=2070623490&scheme=https
+#EXTINF:-1 tvg-chno="139" tvg-id="698" tvg-logo="https://cdn.epg.one/img2/698.png" group-title="Развлекательные",ТВ3
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 tvg-chno="140" tvg-id="1598" tvg-logo="https://cdn.epg.one/img2/1598.png" group-title="Развлекательные",Че!
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_PERETZ/variant.m3u8
+#EXTINF:-1 tvg-chno="141" tvg-id="898" tvg-logo="https://cdn.epg.one/img2/898.png" group-title="Развлекательные",Ю ТВ
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R03_U_SPB/variant.m3u8
+#EXTINF:-1 tvg-chno="142" tvg-id="3010" tvg-logo="https://cdn.epg.one/img2/3010.png" group-title="Развлекательные",Домашний +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_2/variant.m3u8
+#EXTINF:-1 tvg-chno="143" tvg-id="3011" tvg-logo="https://cdn.epg.one/img2/3011.png" group-title="Развлекательные",Домашний +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY_4/variant.m3u8
+#EXTINF:-1 tvg-chno="144" tvg-id="3012" tvg-logo="https://cdn.epg.one/img2/3012.png" group-title="Развлекательные",Домашний +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNY_7/variant.m3u8
+#EXTINF:-1 tvg-chno="145" tvg-id="1003" tvg-logo="https://cdn.epg.one/img2/1003.png" group-title="Развлекательные",Пятница! +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_FRIDAY_7/variant.m3u8
+#EXTINF:-1 tvg-chno="146" tvg-id="3007" tvg-logo="https://cdn.epg.one/img2/3007.png" group-title="Развлекательные",СТС +2
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_STS_EKT/variant.m3u8
+#EXTINF:-1 tvg-chno="147" tvg-id="3009" tvg-logo="https://cdn.epg.one/img2/3009.png" group-title="Развлекательные",СТС +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_STS_7/variant.m3u8
+#EXTINF:-1 tvg-chno="148" tvg-id="3023" tvg-logo="https://cdn.epg.one/img2/3023.png" group-title="Развлекательные",ТНТ +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_4/variant.m3u8
+#EXTINF:-1 tvg-chno="149" tvg-id="3024" tvg-logo="https://cdn.epg.one/img2/3024.png" group-title="Развлекательные",ТНТ +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT_7/variant.m3u8
+#EXTINF:-1 tvg-chno="150" tvg-id="1598" tvg-logo="https://cdn.epg.one/img2/1598.png" group-title="Развлекательные",Че! +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_CHE_4/variant.m3u8
+#EXTINF:-1 tvg-chno="151" tvg-id="2139" tvg-logo="https://cdn.epg.one/img2/2139.png" group-title="Развлекательные (Местные)",Теледом HD
+http://iam-profi.ru/hls-live/livepkgr/_definst_/liveevent/td720.m3u8
+#EXTINF:-1 tvg-chno="152" tvg-id="11797" tvg-logo="https://cdn.epg.one/img2/11797.png" group-title="Развлекательные (Местные)",ВОТ ТВ
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R01_VOTTV/variant.m3u8
+#EXTINF:-1 tvg-chno="153" tvg-id="6783" tvg-logo="https://cdn.epg.one/img2/6783.png" group-title="Развлекательные (Местные)",Тео ТВ
+https://stream.teotv.ru/live/site360/playlist.m3u8
+#EXTINF:-1 tvg-chno="154" tvg-id="2413" tvg-logo="https://cdn.epg.one/img2/2413.png" group-title="Музыкальные",МузСоюз HD
+http://hls-tvsoyuz.cdnvideo.ru/tvsoyuz2/muzsoyuz.6fw0-58xp-acts-esy0/playlist.m3u8
+#EXTINF:-1 tvg-chno="155" tvg-id="5364" tvg-logo="https://cdn.epg.one/img2/5364.png" group-title="Музыкальные",Первый музыкальный HD
+http://hz1.teleport.cc/HLS/HD.m3u8
+#EXTINF:-1 tvg-chno="156" tvg-id="5441" tvg-logo="https://cdn.epg.one/img2/5441.png" group-title="Музыкальные",Твоё ТВ HD
+http://tvoetv.space:8080/tvoetv/index.m3u8
+#EXTINF:-1 tvg-chno="157" tvg-id="5441" tvg-logo="https://cdn.epg.one/img2/5441.png" group-title="Музыкальные",Твоё ТВ HD v1
+http://tvoetv.space:8080/tvoetv/mpegts?token=MkP9_m4vd1
+#EXTINF:-1 tvg-chno="158" tvg-id="5441" tvg-logo="https://cdn.epg.one/img2/5441.png" group-title="Музыкальные",Твоё ТВ HD v3
+http://tvoetv.space:8080/tvoetv/video.m3u8
+#EXTINF:-1 tvg-chno="159" tvg-id="5441" tvg-logo="https://cdn.epg.one/img2/5441.png" group-title="Музыкальные",Твоё ТВ HD v4
+https://tvoetv.space/tvoetv/mpegts
+#EXTINF:-1 tvg-chno="160" tvg-id="5441" tvg-logo="https://cdn.epg.one/img2/5441.png" group-title="Музыкальные",Твоё ТВ HD v5
+https://tvoetv.space/tvoetv/video.m3u8
+#EXTINF:-1 tvg-chno="161" tvg-id="5441" tvg-logo="https://cdn.epg.one/img2/5441.png" group-title="Музыкальные",Твоё ТВ HD v7
+https://tvoetv.space/tvoetv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-chno="162" tvg-id="2022" tvg-logo="https://cdn.epg.one/img2/2022.png" group-title="Музыкальные",Bridge Deluxe HD
+http://stream.mcquack.net/92/index.m3u8
+#EXTINF:-1 tvg-chno="163" tvg-id="681" tvg-logo="https://cdn.epg.one/img2/681.png" group-title="Музыкальные",Europa Plus TV HD
+http://stream.mcquack.net/184/index.m3u8
+#EXTINF:-1 tvg-chno="164" tvg-id="680" tvg-logo="https://cdn.epg.one/img2/680.png" group-title="Музыкальные",FON Music HD
+http://tntm.mediacdn.ru/cdn/tntmusic/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-chno="165" tvg-id="2353" tvg-logo="https://cdn.epg.one/img2/2353.png" group-title="Музыкальные",Восток ТВ
+http://911play.ru:3456/live/VostokSite/cdnVostaoc911tv123456/489.m3u8
+#EXTINF:-1 tvg-chno="166" tvg-id="165" tvg-logo="https://cdn.epg.one/img2/165.png" group-title="Музыкальные",Жара
+http://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
+#EXTINF:-1 tvg-chno="167" tvg-id="2410" tvg-logo="https://cdn.epg.one/img2/2410.png" group-title="Музыкальные",Курай ТВ
+http://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
+#EXTINF:-1 tvg-chno="168" tvg-id="897" tvg-logo="https://cdn.epg.one/img2/897.png" group-title="Музыкальные",Муз ТВ
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R01_OTT_MUZTV_EKT/variant.m3u8
+#EXTINF:-1 tvg-chno="169" tvg-id="897" tvg-logo="https://cdn.epg.one/img2/897.png" group-title="Музыкальные",МУЗ-ТВ
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV/variant.m3u8
+#EXTINF:-1 tvg-chno="170" tvg-id="715" tvg-logo="https://cdn.epg.one/img2/715.png" group-title="Музыкальные",Музыка Первого
+http://rr2.73mtv.org/~109e1a3c05fcad5b22d13b9453dc0db5122/81/hls/pl.m3u8
+#EXTINF:-1 tvg-chno="171" tvg-id="2278" tvg-logo="https://cdn.epg.one/img2/2278.png" group-title="Музыкальные",Шансон ТВ
+http://hls-shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="172" tvg-id="2022" tvg-logo="https://cdn.epg.one/img2/2022.png" group-title="Музыкальные",Bridge
+http://stream.mcquack.net/318/index.m3u8
+#EXTINF:-1 tvg-chno="173" tvg-id="4373" tvg-logo="https://cdn.epg.one/img2/4373.png" group-title="Музыкальные",Bridge Classic
+http://stream.mcquack.net/272/index.m3u8
+#EXTINF:-1 tvg-chno="174" tvg-id="2024" tvg-logo="https://cdn.epg.one/img2/2024.png" group-title="Музыкальные",Bridge Hits
+http://stream.mcquack.net/320/index.m3u8
+#EXTINF:-1 tvg-chno="175" tvg-id="151" tvg-logo="https://cdn.epg.one/img2/151.png" group-title="Музыкальные",Bridge TV
+http://flussonic.mkpnet.ru/tv-ceaa6aa3cc1ea359/video.m3u8
+#EXTINF:-1 tvg-chno="176" tvg-id="575" tvg-logo="https://cdn.epg.one/img2/575.png" group-title="Музыкальные",Mezzo
+https://live-3.otcnet.ru/Mezzo/index.m3u8
+#EXTINF:-1 tvg-chno="177" tvg-id="897" tvg-logo="https://cdn.epg.one/img2/897.png" group-title="Музыкальные",МУЗ-ТВ +4
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_4/variant.m3u8
+#EXTINF:-1 tvg-chno="178" tvg-id="2442" tvg-logo="https://cdn.epg.one/img2/2442.png" group-title="Детские",Смайл ТВ HD
+https://5f05e059699ae.streamlock.net/WEB_Smilik/ngrp:Smilik.stream-adaptive/playlist.m3u8
+#EXTINF:-1 tvg-chno="179" tvg-id="2438" tvg-logo="https://cdn.epg.one/img2/2438.png" group-title="Детские",Капитан Фантастика
+http://stream.mcquack.net/144/index.m3u8
+#EXTINF:-1 tvg-chno="180" tvg-id="740" tvg-logo="https://cdn.epg.one/img2/740.png" group-title="Детские",Карусель
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:-1 tvg-chno="181" tvg-id="740" tvg-logo="https://cdn.epg.one/img2/740.png" group-title="Детские",Карусель (Ставрополь)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_KARUSEL/variant.m3u8
+#EXTINF:-1 tvg-chno="182" tvg-id="1332" tvg-logo="https://cdn.epg.one/img2/1332.png" group-title="Детские",Мульт
+http://flussonic.mkpnet.ru/tv-c8b065a591077c26/video.m3u8
+#EXTINF:-1 tvg-chno="183" tvg-id="2757" tvg-logo="https://cdn.epg.one/img2/2757.png" group-title="Детские",Мультиландия
+http://flussonic.mkpnet.ru/tv-89530153f25733fe/video.m3u8
+#EXTINF:-1 tvg-chno="184" tvg-id="2287" tvg-logo="https://cdn.epg.one/img2/2287.png" group-title="Детские",Радость моя
+http://radm.mediacdn.ru/cdn/radost/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-chno="185" tvg-id="2481" tvg-logo="https://cdn.epg.one/img2/2481.png" group-title="Детские",СТС Kids
+http://178.124.153.123:44400/stskids
+#EXTINF:-1 tvg-chno="186" tvg-id="9327" tvg-logo="https://cdn.epg.one/img2/9327.png" group-title="Детские",Тооку (Якутия)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://s34351.cdn.ngenix.net/hls/CH_R03_TOOKY/variant.m3u8
+#EXTINF:-1 tvg-chno="187" tvg-id="9183" tvg-logo="https://cdn.epg.one/img2/9183.png" group-title="Детские",Cartoon Classics
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
+#EXTINF:-1 tvg-chno="188" tvg-id="601" tvg-logo="https://cdn.epg.one/img2/601.png" group-title="Детские",Cartoon Network
+http://45.132.87.69:8080/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-chno="189" tvg-id="4730" tvg-logo="https://cdn.epg.one/img2/4730.png" group-title="Детские",CineMan Cartoons Big
+http://stream.mcquack.net/348/index.m3u8
+#EXTINF:-1 tvg-chno="190" tvg-id="4687" tvg-logo="https://cdn.epg.one/img2/4687.png" group-title="Детские",CineMan Marvel
+http://stream.mcquack.net/354/index.m3u8
+#EXTINF:-1 tvg-chno="191" tvg-id="4690" tvg-logo="https://cdn.epg.one/img2/4690.png" group-title="Детские",CineMan VHS
+http://stream.mcquack.net/474/index.m3u8
+#EXTINF:-1 tvg-chno="192" tvg-id="410" tvg-logo="https://cdn.epg.one/img2/410.png" group-title="Детские",Da Vinci
+http://stream.mcquack.net/238/index.m3u8
+#EXTINF:-1 tvg-chno="193" tvg-id="1107" tvg-logo="https://cdn.epg.one/img2/1107.png" group-title="Детские",Карусель +7
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL_7/variant.m3u8
+#EXTINF:-1 tvg-chno="194" tvg-id="187" tvg-logo="https://cdn.epg.one/img2/187.png" group-title="Культура",Россия К
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://zabava-htlive.cdn.ngenix.net/hls/CH_RUSSIAK/variant.m3u8
+#EXTINF:-1 tvg-chno="195" tvg-id="1732" tvg-logo="https://cdn.epg.one/img2/1732.png" group-title="Христианские",Надежда
+http://tvhope.cdnvideo.ru/tvhope-pull/tvhope_1/playlist.m3u8
+#EXTINF:-1 tvg-chno="196" tvg-id="2448" tvg-logo="https://cdn.epg.one/img2/2448.png" group-title="Христианские",Союз
+https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
+#EXTINF:-1 tvg-chno="197" tvg-id="2141" tvg-logo="https://cdn.epg.one/img2/2141.png" group-title="Христианские",СПАС
+http://tvspas.mediacdn.ru/cdn/spas/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-chno="198" tvg-id="7104" tvg-logo="https://cdn.epg.one/img2/7104.png" group-title="Хобби и увлечения",Luxury HD
+http://s1.tv-nano.com/Luxury_rec/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-chno="199" tvg-id="2627" tvg-logo="https://cdn.epg.one/img2/2627.png" group-title="Хобби и увлечения",Диалоги о рыбалке
+http://hls.peers.tv/streaming/dialogi_o_rybalke/16/vh1w/playlist.m3u8?token=d680c0c502834299a358e0c1783e9f94&client=97
+#EXTINF:-1 tvg-chno="200" tvg-id="2298" tvg-logo="https://cdn.epg.one/img2/2298.png" group-title="Хобби и увлечения",Загородная Жизнь
+http://185.57.68.33/40/mpegts
+#EXTINF:-1 tvg-chno="201" tvg-id="614" tvg-logo="https://cdn.epg.one/img2/614.png" group-title="Хобби и увлечения",Кухня
+http://stream.mcquack.net/179/index.m3u8
+#EXTINF:-1 tvg-chno="202" tvg-id="2433" tvg-logo="https://cdn.epg.one/img2/2433.png" group-title="Хобби и увлечения",Наша Тема
+https://live-3.otcnet.ru/nashatema/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-chno="203" tvg-id="1755" tvg-logo="https://cdn.epg.one/img2/1755.png" group-title="Хобби и увлечения",НТВ Стиль
+http://cdn.ntv.ru/th_style/mono.m3u8
+#EXTINF:-1 tvg-chno="204" tvg-id="2430" tvg-logo="https://cdn.epg.one/img2/2430.png" group-title="Хобби и увлечения",Оружие
+http://194.158.222.36:6093/
+#EXTINF:-1 tvg-chno="205" tvg-id="1681" tvg-logo="https://cdn.epg.one/img2/1681.png" group-title="Хобби и увлечения",Охотник и рыболов
+https://bl.rutube.ru/livestream/1da5d92af8c55b16241f1eb12a27f00c/index.m3u8?s=QzqPo5cuxaeOJDvPy-nBvg&e=2070623488&scheme=https
+#EXTINF:-1 tvg-chno="206" tvg-id="617" tvg-logo="https://cdn.epg.one/img2/617.png" group-title="Хобби и увлечения",Точка Отрыва
+http://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
+#EXTINF:-1 tvg-chno="207" tvg-id="2301" tvg-logo="https://cdn.epg.one/img2/2301.png" group-title="Хобби и увлечения",Shopping Live
+http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="208" tvg-id="2242" tvg-logo="https://cdn.epg.one/img2/2242.png" group-title="Хобби и увлечения",World Fashion Channel
+http://stream.mcquack.net/119/index.m3u8
+#EXTINF:-1 tvg-chno="209" tvg-id="2168" tvg-logo="https://cdn.epg.one/img2/2168.png" group-title="Местные",Астрахань 24 HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-astrh-htlive.cdn.ngenix.net/hls/CH_R01_ASTRAKHAN24/variant.m3u8
+#EXTINF:-1 tvg-chno="210" tvg-id="2300" tvg-logo="https://cdn.epg.one/img2/2300.png" group-title="Местные",Брянская Губерния HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ct-bryansk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BRYANSK_BRGRUBER/variant.m3u8
+#EXTINF:-1 tvg-chno="211" tvg-id="7705" tvg-logo="https://cdn.epg.one/img2/7705.png" group-title="Местные",Восток 24 HD (Владивосток)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://s91030.cdn.ngenix.net/hls/CH_R01_VOSTOK24_OTT/variant.m3u8
+#EXTINF:-1 tvg-chno="212" tvg-id="5819" tvg-logo="https://cdn.epg.one/img2/5819.png" group-title="Местные",Енисей HD (Красноярск)
+http://hls-eniseytv.cdnvideo.ru/eniseytv/stream1/playlist.m3u8
+#EXTINF:-1 tvg-chno="213" tvg-id="5810" tvg-logo="https://cdn.epg.one/img2/5810.png" group-title="Местные",Липецкое время HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ct-lipetsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_LIPETSK_LVREM/variant.m3u8
+#EXTINF:-1 tvg-chno="214" tvg-id="5830" tvg-logo="https://cdn.epg.one/img2/5830.png" group-title="Местные",Мир Белогорья HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ct-belg-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_BELG_MIR_BLG/variant.m3u8
+#EXTINF:-1 tvg-chno="215" tvg-id="5808" tvg-logo="https://cdn.epg.one/img2/5808.png" group-title="Местные",Осетия Ирыстон HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-vkaz-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_VKAZ_IRISTON/variant.m3u8
+#EXTINF:-1 tvg-chno="216" tvg-id="6742" tvg-logo="https://cdn.epg.one/img2/6742.png" group-title="Местные",Панорама ТВ HD (Тверь)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ct-tver-htlive.cdn.ngenix.net/hls/CH_R01_PANORAMATV/variant.m3u8
+#EXTINF:-1 tvg-chno="217" tvg-id="6675" tvg-logo="https://cdn.epg.one/img2/6675.png" group-title="Местные",Первый Тульский HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ct-tula-htlive.cdn.ngenix.net/hls/CH_R01_OTT_CT_TULA_PERV_TUL/variant.m3u8
+#EXTINF:-1 tvg-chno="218" tvg-id="7710" tvg-logo="https://cdn.epg.one/img2/7710.png" group-title="Местные",РГВК Дагестан HD
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-mahachk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_MAHACHK_DAGESTAN/variant.m3u8
+#EXTINF:-1 tvg-chno="219" tvg-id="6763" tvg-logo="https://cdn.epg.one/img2/6763.png" group-title="Местные",РТВ HD (Раменск)
+https://e10-ll.facecast.net/rtv/0.m3u8
+#EXTINF:-1 tvg-chno="220" tvg-id="11704" tvg-logo="https://cdn.epg.one/img2/11704.png" group-title="Местные",Своё ТВ HD (Ставрополь)
+https://svoetv.mediacdn.ru/cdn/svoetv/playlist.m3u8
+#EXTINF:-1 tvg-chno="221" tvg-id="6792" tvg-logo="https://cdn.epg.one/img2/6792.png" group-title="Местные",Сургут 1 HD
+http://sitv.ru/hls/stv.m3u8
+#EXTINF:-1 tvg-chno="222" tvg-id="6791" tvg-logo="https://cdn.epg.one/img2/6791.png" group-title="Местные",Сургут 86 HD
+http://sitv.ru/hls/s86.m3u8
+#EXTINF:-1 tvg-chno="223" tvg-id="6783" tvg-logo="https://cdn.epg.one/img2/6783.png" group-title="Местные",ТЕО ТВ HD (Москва)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-mos-htlive.cdn.ngenix.net/hls/CH_R01_TEOTV/variant.m3u8
+#EXTINF:-1 tvg-chno="224" tvg-id="2473" tvg-logo="https://cdn.epg.one/img2/2473.png" group-title="Местные",Толк HD (Барнаул)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_TOLK/variant.m3u8
+#EXTINF:-1 tvg-chno="225" tvg-id="5841" tvg-logo="https://cdn.epg.one/img2/5841.png" group-title="Местные",12 Канал (Омск)
+http://12channel.bonus-tv.ru/cdn/12channel/playlist_sdhigh.m3u8
+#EXTINF:-1 tvg-chno="226" tvg-id="88052" tvg-logo="https://cdn.epg.one/img2/88052.png" group-title="Местные",450 (Самара)
+http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="227" tvg-id="5823" tvg-logo="https://cdn.epg.one/img2/5823.png" group-title="Местные",7 канал (Красноярск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R13_OTT_SIB_KRSK_RENTV/variant.m3u8
+#EXTINF:-1 tvg-chno="228" tvg-id="4659" tvg-logo="https://cdn.epg.one/img2/4659.png" group-title="Местные",8 канал (Владивосток)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_OTT8KANAL/variant.m3u8
+#EXTINF:-1 tvg-chno="229" tvg-id="5825" tvg-logo="https://cdn.epg.one/img2/5825.png" group-title="Местные",8 канал (Красноярский край)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R02_OTT_SIB_KRSK_8CHANNEL/variant.m3u8
+#EXTINF:-1 tvg-chno="230" tvg-id="5777" tvg-logo="https://cdn.epg.one/img2/5777.png" group-title="Местные",Абакан 24
+https://bl.rutube.ru/livestream/7c5ae60686a94e04691f6917e1dec066/index.m3u8?s=lbRb3zr0EFJczX70hVvgfw&e=2070623508&scheme=https
+#EXTINF:-1 tvg-chno="231" tvg-id="5816" tvg-logo="https://cdn.epg.one/img2/5816.png" group-title="Местные",Аист
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_IRK_AIST/variant.m3u8
+#EXTINF:-1 tvg-chno="232" tvg-id="5816" tvg-logo="https://cdn.epg.one/img2/5816.png" group-title="Местные",Аист ТВ (Иркутск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_AIST/variant.m3u8
+#EXTINF:-1 tvg-chno="233" tvg-id="2157" tvg-logo="https://cdn.epg.one/img2/2157.png" group-title="Местные",Архыз 24 (Карачаево-Черкесия)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-cherks-htlive.cdn.ngenix.net/hls/CH_R03_ARKHIZ241/variant.m3u8
+#EXTINF:-1 tvg-chno="234" tvg-id="5767" tvg-logo="https://cdn.epg.one/img2/5767.png" group-title="Местные",АТВ Ставрополь
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_STAVR_ATV/variant.m3u8
+#EXTINF:-1 tvg-chno="235" tvg-id="2464" tvg-logo="https://cdn.epg.one/img2/2464.png" group-title="Местные",БСТ
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ural-chel-htlive.cdn.ngenix.net/hls/CH_R01_OTT_BST/variant.m3u8
+#EXTINF:-1 tvg-chno="236" tvg-id="9621" tvg-logo="https://cdn.epg.one/img2/9621.png" group-title="Местные",БСТ 24 (Братск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_BR/variant.m3u8
+#EXTINF:-1 tvg-chno="237" tvg-id="9621" tvg-logo="https://cdn.epg.one/img2/9621.png" group-title="Местные",БСТ Братск
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-sib-irk-htlive.cdn.ngenix.net/hls/CH_R01_TNT_BR/variant.m3u8
+#EXTINF:-1 tvg-chno="238" tvg-id="2468" tvg-logo="https://cdn.epg.one/img2/2468.png" group-title="Местные",Волга
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-vlg-nn-htlive.cdn.ngenix.net/hls/CH_R03_VOLGA/variant.m3u8
+#EXTINF:-1 tvg-chno="239" tvg-id="7705" tvg-logo="https://cdn.epg.one/img2/7705.png" group-title="Местные",Восток 24
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://s91030.cdn.ngenix.net/hls/CH_R01_OTT_DV_VLD_VOSTOK24_OTT/variant.m3u8
+#EXTINF:-1 tvg-chno="240" tvg-id="5722" tvg-logo="https://cdn.epg.one/img2/5722.png" group-title="Местные",Вся Уфа
+https://bl.rutube.ru/livestream/5a88a8d75565c5cdebeb11d87bfc61e9/index.m3u8?s=eKlI_aa8PX3A-krCbqLsRA&e=2070623504&scheme=https
+#EXTINF:-1 tvg-chno="241" tvg-id="6752" tvg-logo="https://cdn.epg.one/img2/6752.png" group-title="Местные",Городской телеканал (Ярославль)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ct-yarl-htlive.cdn.ngenix.net/hls/CH_R02_OTT_CT_YARL_GTREG/variant.m3u8
+#EXTINF:-1 tvg-chno="242" tvg-id="2169" tvg-logo="https://cdn.epg.one/img2/2169.png" group-title="Местные",Грозный
+https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/1.m3u8
+#EXTINF:-1 tvg-chno="243" tvg-id="6751" tvg-logo="https://cdn.epg.one/img2/6751.png" group-title="Местные",Губерния (Хабаровск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://s97982.cdn.ngenix.net/hls/CH_R27_GUBERNYA/variant.m3u8
+#EXTINF:-1 tvg-chno="244" tvg-id="2308" tvg-logo="https://cdn.epg.one/img2/2308.png" group-title="Местные",Доверие (Москва)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-mos-htlive.cdn.ngenix.net/hls/CH_R04_DOVERIE/variant.m3u8
+#EXTINF:-1 tvg-chno="245" tvg-id="6670" tvg-logo="https://cdn.epg.one/img2/6670.png" group-title="Местные",Евразия (Орск)
+https://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8
+#EXTINF:-1 tvg-chno="246" tvg-id="5819" tvg-logo="https://cdn.epg.one/img2/5819.png" group-title="Местные",Енисей (Красноярск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_ENISEY/variant.m3u8
+#EXTINF:-1 tvg-chno="247" tvg-id="2761" tvg-logo="https://cdn.epg.one/img2/2761.png" group-title="Местные",Калейдоскоп ТВ
+http://serv25.vintera.tv:8081/kaleidoscop/kaleidoscop_sd/playlist.m3u8
+#EXTINF:-1 tvg-chno="248" tvg-id="5705" tvg-logo="https://cdn.epg.one/img2/5705.png" group-title="Местные",Катунь 24
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-sib-bul-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_BUL_KATUN24/variant.m3u8
+#EXTINF:-1 tvg-chno="249" tvg-id="5705" tvg-logo="https://cdn.epg.one/img2/5705.png" group-title="Местные",Катунь 24 (Барнаул)
+https://live.katun24.ru:8082/katun/katun/index.m3u8
+#EXTINF:-1 tvg-chno="250" tvg-id="2474" tvg-logo="https://cdn.epg.one/img2/2474.png" group-title="Местные",Крым 24
+http://80.245.112.27:8787/
+#EXTINF:-1 tvg-chno="251" tvg-id="5865" tvg-logo="https://cdn.epg.one/img2/5865.png" group-title="Местные",Новый век (Тамбов)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-ct-tamb-htlive.cdn.ngenix.net/hls/CH_R03_OTT_CT_TAMB_NOVIY_VEK/variant.m3u8
+#EXTINF:-1 tvg-chno="252" tvg-id="4625" tvg-logo="https://cdn.epg.one/img2/4625.png" group-title="Местные",НСК 49 (Новосибирск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-nsk-htlive.cdn.ngenix.net/hls/CH_R01_49CHANNEL/variant.m3u8
+#EXTINF:-1 tvg-chno="253" tvg-id="2459" tvg-logo="https://cdn.epg.one/img2/2459.png" group-title="Местные",НТК (Калмыкия)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-elista-htlive.cdn.ngenix.net/hls/CH_R01_OTT_STH_ELISTA_HAMDAN/variant.m3u8
+#EXTINF:-1 tvg-chno="254" tvg-id="5808" tvg-logo="https://cdn.epg.one/img2/5808.png" group-title="Местные",Осетия-Ирыстон
+http://catchup.videoline.ru/iriston/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-chno="255" tvg-id="5867" tvg-logo="https://cdn.epg.one/img2/5867.png" group-title="Местные",ОТВ (Владивосток)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://s91030.cdn.ngenix.net/hls/CH_R25_OTT_DV_VLD_OTV/variant.m3u8
+#EXTINF:-1 tvg-chno="256" tvg-id="6682" tvg-logo="https://cdn.epg.one/img2/6682.png" group-title="Местные",ОТВ (Екатеринбург)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ural-ekt-htlive.cdn.ngenix.net/hls/CH_R02_OTT_OTV_URAL_EKT/variant.m3u8
+#EXTINF:-1 tvg-chno="257" tvg-id="5867" tvg-logo="https://cdn.epg.one/img2/5867.png" group-title="Местные",ОТВ (Приморье)
+https://jz2lo90hnpy.a.trbcdn.net/livemaster/yo8gr_live-5gorrrfpouq.smil/playlist.m3u8
+#EXTINF:-1 tvg-chno="258" tvg-id="2472" tvg-logo="https://cdn.epg.one/img2/2472.png" group-title="Местные",Первый крымский
+https://live1.1tvcrimea.ru/1tvcrimea.m3u8
+#EXTINF:-1 tvg-chno="259" tvg-id="5818" tvg-logo="https://cdn.epg.one/img2/5818.png" group-title="Местные",Прима (Красноярск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R11_STS/variant.m3u8
+#EXTINF:-1 tvg-chno="260" tvg-id="6763" tvg-logo="https://cdn.epg.one/img2/6763.png" group-title="Местные",Раменское ТВ
+https://e10-ll.facecast.net/rtv/1.m3u8
+#EXTINF:-1 tvg-chno="261" tvg-id="5776" tvg-logo="https://cdn.epg.one/img2/5776.png" group-title="Местные",РТС - Абакан
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_ABAKAN_RTS/variant.m3u8
+#EXTINF:-1 tvg-chno="262" tvg-id="690" tvg-logo="https://cdn.epg.one/img2/690.png" group-title="Местные",Санкт-Петербург
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-nw-spb-htlive.cdn.ngenix.net/hls/CH_R02_SPBREGIONALHD/variant.m3u8
+#EXTINF:-1 tvg-chno="263" tvg-id="7693" tvg-logo="https://cdn.epg.one/img2/7693.png" group-title="Местные",Саратов 24
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://rt-vlg-saratov-htlive.cdn.ngenix.net/hls/CH_R01_SARATOV24/variant.m3u8
+#EXTINF:-1 tvg-chno="264" tvg-id="11704" tvg-logo="https://cdn.epg.one/img2/11704.png" group-title="Местные",Своё ТВ (Ставрополь)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sth-stavr-htlive.cdn.ngenix.net/hls/CH_R03_OTT_STH_STAVR_STV-PLUS/variant.m3u8
+#EXTINF:-1 tvg-chno="265" tvg-id="11705" tvg-logo="https://cdn.epg.one/img2/11705.png" group-title="Местные",Симферополь 24
+https://simf.1tvcrimea.ru/simferopol24.m3u8
+#EXTINF:-1 tvg-chno="266" tvg-id="2830" tvg-logo="https://cdn.epg.one/img2/2830.png" group-title="Местные",Сочи 24
+http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
+#EXTINF:-1 tvg-chno="267" tvg-id="5775" tvg-logo="https://cdn.epg.one/img2/5775.png" group-title="Местные",ТВ-7 Абакан
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-abakan-htlive.cdn.ngenix.net/hls/CH_R01_TV7/variant.m3u8
+#EXTINF:-1 tvg-chno="268" tvg-id="5775" tvg-logo="https://cdn.epg.one/img2/5775.png" group-title="Местные",ТВ7 (Абакан)
+https://ctv7.ru/live/1.m3u8
+#EXTINF:-1 tvg-chno="269" tvg-id="5821" tvg-logo="https://cdn.epg.one/img2/5821.png" group-title="Местные",ТВК (Красноярск)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-krsk-htlive.cdn.ngenix.net/hls/CH_R01_TVK24/variant.m3u8
+#EXTINF:-1 tvg-chno="270" tvg-id="5821" tvg-logo="https://cdn.epg.one/img2/5821.png" group-title="Местные",ТВК Красноярск
+https://air.tvk6.ru/tvk24/playlist.m3u8
+#EXTINF:-1 tvg-chno="271" tvg-id="6782" tvg-logo="https://cdn.epg.one/img2/6782.png" group-title="Местные",Тивиком
+https://stream.trafjam.ru/tvcom/studio/tracks-v1a1/rewind-43200.m3u8
+#EXTINF:-1 tvg-chno="272" tvg-id="2473" tvg-logo="https://cdn.epg.one/img2/2473.png" group-title="Местные",Толк
+https://live-tolknews.cdnvideo.ru/tolknews/stream/playlist.m3u8
+#EXTINF:-1 tvg-chno="273" tvg-id="7681" tvg-logo="https://cdn.epg.one/img2/7681.png" group-title="Местные",Томское время
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-sib-tomsk-htlive.cdn.ngenix.net/hls/CH_R01_OTT_SIB_TOMSK_TOMSKVREMIA/variant.m3u8
+#EXTINF:-1 tvg-chno="274" tvg-id="7825" tvg-logo="https://cdn.epg.one/img2/7825.png" group-title="Местные",ТСВ
+https://tsv.md/stream/hls/tsv-online/index.m3u8
+#EXTINF:-1 tvg-chno="275" tvg-id="11793" tvg-logo="https://cdn.epg.one/img2/11793.png" group-title="Местные",Шаян ТВ (Татарстан)
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+http://s45177.cdn.ngenix.net/hls/CH_R03_SHAYNTV/variant.m3u8
+#EXTINF:-1 tvg-chno="276" tvg-id="6776" tvg-logo="https://cdn.epg.one/img2/6776.png" group-title="Местные",Эхо 24 (Новоуральск)
+http://stream.novouralsk-news.ru/echotv24/live.m3u8
+#EXTINF:-1 tvg-chno="277" tvg-id="4640" tvg-logo="https://cdn.epg.one/img2/4640.png" group-title="Местные",Югра
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ural-sur-htlive.cdn.ngenix.net/hls/CH_R04_OTT_UGRA_URAL_SUR/variant.m3u8
+#EXTINF:-1 tvg-chno="278" tvg-id="9185" tvg-logo="https://cdn.epg.one/img2/9185.png" group-title="Местные",Якутия 24
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://s34351.cdn.ngenix.net/hls/CH_R14_OTT_DV_YKT_YKT/variant.m3u8
+#EXTINF:-1 tvg-chno="279" tvg-id="9329" tvg-logo="https://cdn.epg.one/img2/9329.png" group-title="Местные",Ямал-Регион
+#EXTVLCOPT:http-user-agent=WINK/1.80.1
+#KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
+#KODIPROP:inputstream.adaptive.stream_headers=User-Agent=WINK%2F1.80.1
+https://rt-ural-nbk-htlive.cdn.ngenix.net/hls/CH_R04_OTT_YAMREG_URAL_YNF/variant.m3u8
+#EXTINF:-1 tvg-chno="280" tvg-id="7314" tvg-logo="https://cdn.epg.one/img2/7314.png" group-title="HD",Кинеко HD
+https://stream-msk-18.ott.tricolor.tv:443/dtv/id992_MSKSG-PVR-1--Kineko_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1NDIxOTAwNzk1ODc0MiIsImV4cCI6MTc1OTMwNDUwMCwiaHdpZCI6IjE0MzhiZTY5MWYzZjkxNWNkN2E0NDA1ZmZiNDhjNTc1M2E2MDk1ZWVkM2IwMGZiMWFkZGM3OGVhZTAwYmU5YzEiLCJsYXN0X3JlcV9kYXRlIjoxNzU4Njk5NzAwLCJzZXNzaW9uX2lkIjoiYzAyZDcwYjlhNTg0M2E4ODYxYzNkZTcyNmY2MDgxZDUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.I4dUwTfD1GBg3RK-UB4O511C8umI4R3EiN1A2xh-BGQ
+#EXTINF:-1 tvg-chno="281" tvg-id="2835" tvg-logo="https://cdn.epg.one/img2/2835.png" group-title="HD",Наше Мужское HD
+http://stream.mcquack.net/362/index.m3u8
+#EXTINF:-1 tvg-chno="282" tvg-id="2018" tvg-logo="https://cdn.epg.one/img2/2018.png" group-title="HD",Наше HD
+http://stream.mcquack.net/217/index.m3u8
+#EXTINF:-1 tvg-chno="283" tvg-id="7315" tvg-logo="https://cdn.epg.one/img2/7315.png" group-title="HD",Сапфир HD
+https://stream-msk-17.ott.tricolor.tv/dtv/id991_MSKSG-PVR-1--Sapphire_HD/04/plst.m3u8?drmreq=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJhcHBfdHlwZSI6ImFwdHBfb3R0IiwiY2xhc3MiOiJCUk9XU0VSIiwiZHJlaWQiOiI1NDIxOTAwNzk1ODc0MiIsImV4cCI6MTc1OTMwNDUwMCwiaHdpZCI6IjE0MzhiZTY5MWYzZjkxNWNkN2E0NDA1ZmZiNDhjNTc1M2E2MDk1ZWVkM2IwMGZiMWFkZGM3OGVhZTAwYmU5YzEiLCJsYXN0X3JlcV9kYXRlIjoxNzU4Njk5NzAwLCJzZXNzaW9uX2lkIjoiYzAyZDcwYjlhNTg0M2E4ODYxYzNkZTcyNmY2MDgxZDUiLCJ0b2tlbl90eXBlIjoiQ29udGVudEFjY2Vzc1Rva2VuIiwidHlwZSI6Ik1PWklMTEEifQ.I4dUwTfD1GBg3RK-UB4O511C8umI4R3EiN1A2xh-BGQ
+#EXTINF:-1 tvg-chno="284" tvg-id="2186" tvg-logo="https://cdn.epg.one/img2/2186.png" group-title="HD",DocuBox HD
+https://iptv.prosto.tv/ch93/index.m3u8
+#EXTINF:-1 tvg-chno="285" tvg-id="2012" tvg-logo="https://cdn.epg.one/img2/2012.png" group-title="HD",Viju+ Planet HD
+http://stream.mcquack.net/240/index.m3u8
+#EXTINF:-1 tvg-chno="286" tvg-id="2838" tvg-logo="https://cdn.epg.one/img2/2838.png" group-title="HD",Viju+ Serial HD
+http://stream.mcquack.net/311/index.m3u8
+#EXTINF:-1 tvg-chno="287" tvg-id="2479" tvg-logo="https://cdn.epg.one/img2/2479.png" group-title="HD",Эхо ТВ
+http://live-echotv.cdnvideo.ru/echotv/echotv.sdp/playlist.m3u8
+#EXTINF:-1 tvg-chno="288" tvg-id="2801" tvg-logo="https://cdn.epg.one/img2/2801.png" group-title="4K",Love Nature 4K
+https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
+#EXTINF:-1 tvg-chno="289" tvg-id="618" tvg-logo="https://cdn.epg.one/img2/618.png" group-title="Разное",Мама
+https://stream8.cinerama.uz/1244/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-chno="290" tvg-id="2437" tvg-logo="https://cdn.epg.one/img2/2437.png" group-title="Разное",Рыжий
+https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-chno="291" tvg-id="2011" tvg-logo="https://cdn.epg.one/img2/2011.png" group-title="Разное",Ani
+http://185.46.16.239:8000/Ani
