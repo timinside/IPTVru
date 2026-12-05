@@ -905,14 +905,8 @@ http://ott.watch/stream/6HAPZWKKG3/432.m3u8
 #EXTINF:-1 tvg-id="6211" tvg-logo="http://epg.one/img2/6211.png" group-title="кино" ,Eye Modern HD
 
 #EXTINF:-1 tvg-id="6241" tvg-logo="http://epg.one/img2/6241.png" group-title="кино" ,Start Air HD
-http://176.118.197.101/START_AIR/index.m3u8
-#EXTINF:-1 tvg-id="6241" tvg-logo="http://epg.one/img2/6241.png" group-title="кино",Start Air (резерв)
-http://stream.mcquack.net/128/index.m3u8
-#EXTINF:-1 tvg-id="6241" tvg-logo="http://epg.one/img2/6241.png" group-title="кино",Start Air (3)
+https://livetv.mylifeisgood.net.ru/channels/strwc.m3u8
 http://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="6241" tvg-logo="http://epg.one/img2/6241.png" group-title="кино",Start Air (4)
-http://str2.iptvhd.ru:8080/START_Air_HD/index.m3u8
-
 #EXTINF:-1 tvg-id="6248" tvg-logo="http://epg.one/img2/6248.png" group-title="кино" ,Magic Karate HD
 
 #EXTINF:-1 tvg-id="6249" tvg-logo="http://epg.one/img2/6249.png" group-title="кино" ,Magic VHS HD
