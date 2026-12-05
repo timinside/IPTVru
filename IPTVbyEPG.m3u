@@ -346,7 +346,13 @@ http://217.11.177.56/streams/media/tv1000-action_720x576/index.m3u8
 #EXTINF:-1 tvg-chno="126" tvg-id="994" tvg-logo="https://cdn.epg.one/img2/994.png" group-title="Кино и сериалы",Русский бестселлер
 http://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
 #EXTINF:-1 tvg-chno="127" tvg-id="6241" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы",Start Air
-https://okkotv-live.cdnvideo.ru/channel/START_Air_HD/1080p.m3u8
+http://176.118.197.101/START_AIR/index.m3u8
+#EXTINF:-1 tvg-chno="127" tvg-id="6241" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы",Start Air (2)
+http://stream.mcquack.net/128/index.m3u8
+#EXTINF:-1 tvg-chno="127" tvg-id="6241" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы",Start Air (3)
+http://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-chno="127" tvg-id="6241" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы",Start Air (4)
+http://str2.iptvhd.ru:8080/START_Air_HD/index.m3u8
 http://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv
 #EXTVLCOPT:http-user-agent=WINK/1.80.1
 #KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
