@@ -408,6 +408,10 @@ http://flussonic.mkpnet.ru/tv-ccf8c891702508a7/video.m3u8
 https://stream.smotrim.ru/hls2/fasttv01/playlist_3.m3u8
 #EXTINF:-1 tvg-chno="156" tvg-id="start-air" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы",Start Air
 https://livetv.mylifeisgood.net.ru/channels/strwc.m3u8
+#EXTINF:-1 tvg-chno="156" tvg-id="start-air" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы",Start Air (2)
+https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeStreams/StreamsTV-RU/start_air_00608a79.m3u8
+#EXTINF:-1 tvg-chno="156" tvg-id="start-air" tvg-logo="https://cdn.epg.one/img2/6241.png" group-title="Кино и сериалы",Start Air (3)
+http://77.235.1.19:8000/play/a07k/index.m3u8
 http://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv
 #EXTVLCOPT:http-user-agent=WINK/1.80.1
 #KODIPROP:inputstream.adaptive.manifest_headers=User-Agent=WINK%2F1.80.1
