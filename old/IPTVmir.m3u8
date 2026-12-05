@@ -908,6 +908,10 @@ http://ott.watch/stream/6HAPZWKKG3/432.m3u8
 http://176.118.197.101/START_AIR/index.m3u8
 #EXTINF:-1 tvg-id="start-air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="кино",Start Air (резерв)
 http://stream.mcquack.net/128/index.m3u8
+#EXTINF:-1 tvg-id="start-air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="кино",Start Air (3)
+http://fs.uplink.kz/start_air/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="start-air" tvg-logo="https://iptvx.one/picons/start-air.png" group-title="кино",Start Air (4)
+http://str2.iptvhd.ru:8080/START_Air_HD/index.m3u8
 
 #EXTINF:-1 tvg-id="6248" tvg-logo="http://epg.one/img2/6248.png" group-title="кино" ,Magic Karate HD
 
